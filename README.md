@@ -39,8 +39,12 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Remove Stopwords | Remove tokens found in a supplied stopword collection while preserving the order of remaining words. | https://www.tensortonic.com/problems/remove-stopwords |
 | Sample Variance & Standard Deviation | Compute sample variance and standard deviation with Bessel's correction from a numeric collection. | https://www.tensortonic.com/problems/sample-var-std |
 | Implement Sigmoid in NumPy | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. | https://www.tensortonic.com/problems/sigmoid-numpy |
+| Simple Moving Average | Compute the simple moving average over complete fixed-size windows of a numeric time series. | https://www.tensortonic.com/problems/simple-moving-average |
 | Time-Based Split with a Gap | Split rows into training and validation sets along time, with a gap after the cutoff so labels cannot leak across it. | https://www.tensortonic.com/problems/time-based-split-with-gap |
 | Implement z-Score Standardization | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. | https://www.tensortonic.com/problems/zscore-standardization |
+| Move an Agent on a Grid |  | https://www.tensortonic.com/projects/rl-environment/rl-env-move-agent |
+| Decide the Reward and Whether the Episode Ended |  | https://www.tensortonic.com/projects/rl-environment/rl-env-step-outcome |
+| Merge the Most Frequent Pair |  | https://www.tensortonic.com/projects/tiny-gpt/gpt-bpe-merge-step |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/adityakushwaha_tech27)
 <!-- tensortonic:end -->
